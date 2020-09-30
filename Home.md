@@ -1,0 +1,1 @@
+Welcome to the stock_test! This depository is essentially a save file for various projects I work on in Google Collab (it is much faster to clone a repository into Google Collab than to upload it). None of the data here should be taken as complete or usable outside of the context in which it was developed on my personal files.
